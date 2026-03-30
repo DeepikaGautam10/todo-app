@@ -1,0 +1,60 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background-color: #fff9eb;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 580px;
+  box-shadow: 0 8px 32px rgba(80, 90, 50, 0.15);
+  overflow: hidden;
+}
+
+.create-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background-color: #d8e4b0;
+}
+
+.divider {
+  height: 1px;
+  background-color: #D8CEBC;
+}
+
+.list-section {
+  padding: 20px 24px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.section-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2C2C1E;
+}
+
+.plus-btn {
+  background-color: #5C6B3A;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: background 0.2s;
+}
+
+.plus-btn:hover {
+  background-color: #4a5630;
+}

@@ -1,0 +1,46 @@
+.todo-item {
+  background-color: #EAE0C8;
+  border: 1px solid #D8CEBC;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.todo-item:hover {
+  box-shadow: 0 4px 12px rgba(80, 90, 50, 0.12);
+  transform: translateY(-1px);
+}
+
+.todo-content {
+  flex: 1;
+  min-width: 0; /* needed for text-overflow to work */
+}
+
+.todo-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2C2C1E;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.todo-body {
+  font-size: 13px;
+  color: #5A5A48;
+  line-height: 1.5;
+}
+
+.todo-date {
+  font-size: 11px;
+  color: #8A9E5C;
+  white-space: nowrap;
+  margin-top: 2px;
+  font-weight: 500;
+}
